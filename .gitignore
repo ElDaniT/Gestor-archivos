@@ -1,0 +1,17 @@
+# Archivos subidos por usuarios (no versionar)
+gestor-archivos/uploads/*
+!gestor-archivos/uploads/.gitkeep
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# VSCode (opcional, puedes quitarlo si quieres versionar la config)
+.vscode/
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
+.env.local
